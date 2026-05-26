@@ -1,0 +1,6 @@
+{
+  "name": "Apex Exam Prep",
+  "description": "Complete JEE Main/Advanced, NDA, IISER Aptitude Test, Class 11 & 12 preparation ecosystem with live simulations, a mock test builder, mock exam engines, dynamic notes, previous year question banks, progress analytics, and an integrated AI doubt solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
